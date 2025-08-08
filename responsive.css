@@ -1,0 +1,19 @@
+@media(max-width:768px){
+    .item{
+        width:100%;
+    }
+    h1{
+        color:red;
+    }
+    .hero{
+        padding:40px 20px;
+        font-size:100px;
+    }
+    .feature__item{
+        padding:100px;
+    }
+    .feature__title{
+        font-size:50px;
+    }
+}
+
